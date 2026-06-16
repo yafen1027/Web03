@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>星光餐館</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="header-overlay">
+            <h1>星光餐館</h1>
+            <p>品味美食，享受每一刻</p>
+        </div>
+    </header>
+
+    <nav>
+        <a href="#about">餐廳介紹</a>
+        <a href="#menu">招牌料理</a>
+        <a href="#contact">聯絡我們</a>
+    </nav>
+
+    <section id="about">
+        <h2>餐廳介紹</h2>
+
+        <p>
+            星光餐館成立於 2015 年，致力於提供新鮮、美味且充滿創意的料理。
+            我們精選優質食材，結合主廚多年的烹飪經驗，
+            為每位顧客帶來難忘的用餐體驗。
+        </p>
+    </section>
+
+    <section id="menu">
+        <h2>招牌料理</h2>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=800"
+                 alt="香煎牛排">
+
+            <h3>香煎牛排</h3>
+
+            <p>精選頂級牛肉，外酥內嫩，搭配特製醬汁。</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=800"
+                 alt="海鮮義大利麵">
+
+            <h3>海鮮義大利麵</h3>
+
+            <p>新鮮蝦仁、蛤蜊與濃郁白醬的完美結合。</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=800"
+                 alt="提拉米蘇">
+
+            <h3>經典提拉米蘇</h3>
+
+            <p>香醇咖啡與綿密起司交織出的幸福滋味。</p>
+        </div>
+
+        <button id="menuBtn" class="menu-btn">
+            查看完整菜單
+        </button>
+    </section>
+
+    <section id="contact">
+        <h2>聯絡我們</h2>
+
+        <p>地址：台中市美食路 100 號</p>
+        <p>電話：(04) 1234-5678</p>
+        <p>營業時間：11:00 ～ 21:00</p>
+    </section>
+
+    <!-- 菜單對話框 -->
+    <div id="menuModal" class="modal">
+
+        <div class="modal-content">
+
+            <span class="close">&times;</span>
+
+            <h2>完整菜單</h2>
+
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=300">
+                <div>
+                    <h3>香煎牛排</h3>
+                    <p>NT$ 680</p>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=300">
+                <div>
+                    <h3>海鮮義大利麵</h3>
+                    <p>NT$ 420</p>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1633436375153-d7045cb93e38?w=300">
+                <div>
+                    <h3>松露燉飯</h3>
+                    <p>NT$ 450</p>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1529692236671-f1de6e43e19a?w=300">
+                <div>
+                    <h3>法式羊排</h3>
+                    <p>NT$ 780</p>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=300">
+                <div>
+                    <h3>經典提拉米蘇</h3>
+                    <p>NT$ 180</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 星光餐館 All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
